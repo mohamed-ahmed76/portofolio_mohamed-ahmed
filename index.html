@@ -1,0 +1,593 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <script>
+    (function(){var t=localStorage.getItem('portfolio-theme');if(t)document.documentElement.setAttribute('data-theme',t);})();
+  </script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Mohamed A. Saad — UI/UX Designer Portfolio. Crafting intuitive and visually stunning digital experiences.">
+  <title>Mohamed A. Saad | UI/UX Designer</title>
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Loading Animation -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-logo">MS</div>
+      <div class="loader-bar">
+        <div class="loader-progress"></div>
+      </div>
+      <p class="loader-text">Loading Experience</p>
+    </div>
+  </div>
+
+  <!-- Mouse Follow Glow -->
+  <div class="mouse-glow" id="mouseGlow" aria-hidden="true"></div>
+
+  <!-- Navbar -->
+  <header class="navbar" id="navbar">
+    <nav class="nav-container">
+      <a href="#home" class="nav-logo">M<span class="logo-accent">.</span>Saad</a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+        <span class="hamburger"></span>
+      </button>
+
+      <ul class="nav-menu" id="navMenu">
+        <li><a href="#home" class="nav-link active">Home</a></li>
+        <li><a href="#about" class="nav-link">About</a></li>
+        <li><a href="#education" class="nav-link">Education</a></li>
+        <li><a href="#certifications" class="nav-link">Certifications</a></li>
+        <li><a href="#skills" class="nav-link">Skills</a></li>
+        <li><a href="#projects" class="nav-link">Projects</a></li>
+        <li><a href="#feedback" class="nav-link">Feedback</a></li>
+        <li><a href="#services" class="nav-link">Services</a></li>
+        <li><a href="#contact" class="nav-link">Contact</a></li>
+      </ul>
+
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark/light mode">
+        <span class="theme-icon sun-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/></svg>
+        </span>
+        <span class="theme-icon moon-icon">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg>
+        </span>
+      </button>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Home Section -->
+    <section class="section home" id="home">
+      <div class="floating-shapes" aria-hidden="true">
+        <div class="shape shape-1"></div>
+        <div class="shape shape-2"></div>
+        <div class="shape shape-3"></div>
+        <div class="shape shape-4"></div>
+      </div>
+
+      <div class="container home-grid">
+        <div class="home-content reveal-left">
+          <p class="home-intro">Hello in my design world</p>
+          <h1 class="home-title">Mohamed A. Saad</h1>
+          <p class="home-subtitle"><span id="typingText"></span><span class="typing-cursor">|</span></p>
+          <div class="home-bio">
+            <p>Passionate UI/UX Designer crafting intuitive and visually stunning digital experiences.</p>
+            <p>I specialize in user-centered design, turning complex problems into simple, elegant solutions that users love.</p>
+            <p>Skilled in Figma, prototyping, user research, and design systems, I bridge the gap between business goals and delightful interfaces.</p>
+            <p>My work has helped startups and established brands increase user engagement and conversion rates through thoughtful design.</p>
+            <p>Driven by empathy and curiosity, I'm always exploring new ways to create meaningful human-centered digital products.</p>
+          </div>
+          <div class="home-buttons">
+            <a href="#projects" class="btn btn-primary ripple-btn">My Projects</a>
+            <a href="#" class="btn btn-outline ripple-btn" download>Download CV</a>
+          </div>
+        </div>
+
+        <div class="home-image reveal-right">
+          <div class="profile-frame">
+            <!-- Place Profile Image Here -->
+            <div class="profile-placeholder">
+             <img width="550px" src="assets/pic 1.png" alt="">
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <a href="#about" class="scroll-indicator" aria-label="Scroll to about section">
+        <span class="scroll-dot"></span>
+      </a>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about" id="about">
+      <div class="container about-grid">
+        <div class="about-image reveal-left">
+          <div class="image-hover-wrap">
+            <!-- Place About Image Here -->
+            <div class="about-placeholder">
+              <img width="550px" src="assets/pic 2.png" alt="">        
+            </div>
+          </div>
+        </div>
+
+        <div class="about-content reveal-right">
+          <span class="section-tag">Who I Am</span>
+          <h2 class="section-title">About Me</h2>
+          <div class="about-text">
+            <p>From sketching rough wireframes on paper to breathing life into them with elegant interfaces, I am a passionate UI/UX Designer who loves creating seamless digital experiences.</p>
+            <p>With a strong command of HTML and CSS, I turn my designs into clean, responsive, and pixel-perfect realities that work beautifully across all devices.</p>
+            <p>Every project is a journey — starting with understanding users' needs, crafting intuitive flows, and ending with delightful interfaces that users genuinely enjoy.</p>
+            <p>Driven by curiosity and creativity, I bridge the gap between beautiful design and functional code, building products that not only look great but feel effortless to use.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section class="section education" id="education">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">My Journey</span>
+          <h2 class="section-title">Education</h2>
+        </div>
+
+        <div class="timeline reveal-up">
+          <div class="timeline-item">
+            <div class="timeline-marker"></div>
+            <div class="education-card card-hover">
+              <div class="education-header">
+                <h3 class="education-title">Faculty of Science – Zagazig University</h3>
+                <span class="education-badge">In Progress</span>
+              </div>
+              <p class="education-degree">Physics and Computer Science Department</p>
+              <div class="education-meta">
+                <span class="meta-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 10v6M2 10l10-5 10 5-10 5z"/><path d="M6 12v5c3 3 9 3 12 0v-5"/></svg>
+                  Still Student – Fourth Year
+                </span>
+                <span class="meta-item">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>
+                  Grade: Very Good
+                </span>
+              </div>
+              <div class="education-description">
+                <p>The Physics and Computer Science Department is a dynamic hub where the fundamental laws of the universe meet the transformative power of computation.</p>
+                <p>We offer cutting-edge programs that blend theoretical physics, quantum mechanics, and advanced computer science, preparing students to solve complex real-world challenges.</p>
+                <p>Our faculty and researchers work at the intersection of both fields — from computational physics and simulations to artificial intelligence, data science, and quantum computing.</p>
+                <p>Equipped with modern laboratories, high-performance computing facilities, and collaborative projects, the department fosters innovation, research excellence, and interdisciplinary learning.</p>
+                <p>Graduates emerge as versatile professionals ready to drive advancements in technology, scientific discovery, and the future of computing.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="section certifications" id="certifications">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">Achievements</span>
+          <h2 class="section-title">Certifications</h2>
+        </div>
+
+        <div class="cert-grid">
+          <article class="cert-card card-hover reveal-up">
+            <div class="cert-image">
+              <!-- Certificate Image -->
+              <div class="cert-placeholder">
+                <img width="350px" src="assets/pic 5.jpg" alt="View Certificate">
+              </div>
+            </div>
+            <div class="cert-body">
+              <h3 class="cert-title">Elementary English Conversation</h3>
+              <p class="cert-desc">Your first step to speaking English with confidence master everyday conversations and overcome the fear of speaking.</p>
+              <span class="cert-date">June 2024</span>
+              <!-- Add Certificate Link Here -->
+              <a href="#" class="btn btn-sm btn-outline ripple-btn cert-link">View Certificate</a>
+            </div>
+          </article>
+
+          <article class="cert-card card-hover reveal-up">
+            <div class="cert-image">
+              <!-- Certificate Image -->
+              <div class="cert-placeholder">
+                <img width="350px" src="assets/pic 4.jpg" alt="View Certificate">
+              </div>
+            </div>
+            <div class="cert-body">
+              <h3 class="cert-title">Human Development (Self-Esteem)</h3>
+              <p class="cert-desc">A transformative journey to rebuild your self-esteem, master self-confidence, and unlock your true potential for personal and professional success.</p>
+              <span class="cert-date">June 2024</span>
+              <!-- Add Certificate Link Here -->
+              <a href="#" class="btn btn-sm btn-outline ripple-btn cert-link">View Certificate</a>
+            </div>
+          </article>
+
+          <article class="cert-card card-hover reveal-up">
+            <div class="cert-image">
+              <!-- Certificate Image -->
+              <div class="cert-placeholder">
+                <img width="350px" src="assets/pic 3.png" alt="Interaction Design Foundation Logo">
+              </div>
+            </div>
+            <div class="cert-body">
+              <h3 class="cert-title">Interaction Design fundamentals — UX Research</h3>
+              <p class="cert-desc">In-depth training on qualitative and quantitative user research methodologies and analysis.</p>
+              <span class="cert-date">February 2026</span>
+              <!-- Add Certificate Link Here -->
+              <a href="#" class="btn btn-sm btn-outline ripple-btn cert-link">View Certificate</a>
+            </div>
+          </article>
+          
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills" id="skills">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">Expertise</span>
+          <h2 class="section-title">Skills</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-card reveal-up">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 11l3 3L22 4"/><path d="M21 12v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h11"/></svg>
+            </div>
+            <h3 class="skill-name">Usability Testing</h3>
+          </div>
+
+          <div class="skill-card reveal-up">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
+            </div>
+            <h3 class="skill-name">User-centered Design</h3>
+          </div>
+
+          <div class="skill-card reveal-up">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 3h6a4 4 0 0 1 4 4v14a3 3 0 0 0-3-3H2z"/><path d="M22 3h-6a4 4 0 0 0-4 4v14a3 3 0 0 1 3-3h7z"/></svg>
+            </div>
+            <h3 class="skill-name">UX Research</h3>
+          </div>
+
+          <div class="skill-card reveal-up">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+            </div>
+            <h3 class="skill-name">User Interface Design</h3>
+          </div>
+
+          <div class="skill-card reveal-up">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+            </div>
+            <h3 class="skill-name">Project Management</h3>
+          </div>
+
+          <div class="skill-card reveal-up">
+            <div class="skill-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polygon points="12 2 2 7 12 12 22 7 12 2"/><polyline points="2 17 12 22 22 17"/><polyline points="2 12 12 17 22 12"/></svg>
+            </div>
+            <h3 class="skill-name">User Experience Design (UED)</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="section projects" id="projects">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">Portfolio</span>
+          <h2 class="section-title">Projects</h2>
+        </div>
+
+        <div class="projects-grid">
+          <article class="project-card reveal-up">
+            <div class="project-image-wrap">
+              <!-- Project Image -->
+              <div class="project-placeholder">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+              </div>
+              <div class="project-overlay">
+                <!-- Project Link -->
+                <a href="#" class="project-link-btn ripple-btn" aria-label="View project">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                </a>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">FinFlow — Banking App Redesign</h3>
+              <p class="project-desc">Complete UX overhaul of a mobile banking application focusing on accessibility and simplified financial workflows.</p>
+              <div class="project-meta">
+                <span class="project-date">June 2025</span>
+                <span class="project-tools">Figma · Protopie · Maze</span>
+              </div>
+              <a href="#" class="btn btn-sm btn-primary ripple-btn">View Project</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal-up">
+            <div class="project-image-wrap">
+              <!-- Project Image -->
+              <div class="project-placeholder">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/></svg>
+              </div>
+              <div class="project-overlay">
+                <!-- Project Link -->
+                <a href="#" class="project-link-btn ripple-btn" aria-label="View project">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                </a>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">HealthTrack Dashboard</h3>
+              <p class="project-desc">Data-rich healthcare analytics dashboard with intuitive visualizations for medical professionals.</p>
+              <div class="project-meta">
+                <span class="project-date">March 2025</span>
+                <span class="project-tools">Figma · Adobe XD · HTML/CSS</span>
+              </div>
+              <a href="#" class="btn btn-sm btn-primary ripple-btn">View Project</a>
+            </div>
+          </article>
+
+          <article class="project-card reveal-up">
+            <div class="project-image-wrap">
+              <!-- Project Image -->
+              <div class="project-placeholder">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/></svg>
+              </div>
+              <div class="project-overlay">
+                <!-- Project Link -->
+                <a href="#" class="project-link-btn ripple-btn" aria-label="View project">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
+                </a>
+              </div>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">EcoShop E-Commerce Platform</h3>
+              <p class="project-desc">Sustainable shopping experience with personalized recommendations and seamless checkout flow.</p>
+              <div class="project-meta">
+                <span class="project-date">December 2024</span>
+                <span class="project-tools">Figma · Principle · UserTesting</span>
+              </div>
+              <a href="#" class="btn btn-sm btn-primary ripple-btn">View Project</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Feedback Section -->
+    <section class="section feedback" id="feedback">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">Testimonials</span>
+          <h2 class="section-title">Feedback</h2>
+        </div>
+
+        <div class="testimonial-slider reveal-up">
+          <div class="testimonial-track" id="testimonialTrack">
+            <div class="testimonial-slide">
+              <div class="testimonial-card">
+                <div class="testimonial-avatar">
+                  <!-- Client Avatar -->
+                  <div class="avatar-placeholder">SA</div>
+                </div>
+                <h4 class="testimonial-name">Sarah Anderson</h4>
+                <div class="testimonial-stars" aria-label="5 out of 5 stars">
+                  <span class="star filled">★</span><span class="star filled">★</span><span class="star filled">★</span><span class="star filled">★</span><span class="star filled">★</span>
+                </div>
+                <p class="testimonial-comment">"Mohamed transformed our product vision into a stunning, user-friendly interface. His attention to detail and user empathy made all the difference in our launch success."</p>
+              </div>
+            </div>
+
+            <div class="testimonial-slide">
+              <div class="testimonial-card">
+                <div class="testimonial-avatar">
+                  <!-- Client Avatar -->
+                  <div class="avatar-placeholder">JK</div>
+                </div>
+                <h4 class="testimonial-name">James Kowalski</h4>
+                <div class="testimonial-stars" aria-label="5 out of 5 stars">
+                  <span class="star filled">★</span><span class="star filled">★</span><span class="star filled">★</span><span class="star filled">★</span><span class="star filled">★</span>
+                </div>
+                <p class="testimonial-comment">"Working with Mohamed was a game-changer. He delivered a complete design system that our entire team could implement consistently. Highly recommended!"</p>
+              </div>
+            </div>
+
+            <div class="testimonial-slide">
+              <div class="testimonial-card">
+                <div class="testimonial-avatar">
+                  <!-- Client Avatar -->
+                  <div class="avatar-placeholder">EP</div>
+                </div>
+                <h4 class="testimonial-name">Emily Parker</h4>
+                <div class="testimonial-stars" aria-label="5 out of 5 stars">
+                  <span class="star filled">★</span><span class="star filled">★</span><span class="star filled">★</span><span class="star filled">★</span><span class="star filled">★</span>
+                </div>
+                <p class="testimonial-comment">"His research-driven approach helped us understand our users deeply. The resulting designs increased our conversion rate by 40%. Exceptional work!"</p>
+              </div>
+            </div>
+
+            <div class="testimonial-slide">
+              <div class="testimonial-card">
+                <div class="testimonial-avatar">
+                  <!-- Client Avatar -->
+                  <div class="avatar-placeholder">MR</div>
+                </div>
+                <h4 class="testimonial-name">Michael Rodriguez</h4>
+                <div class="testimonial-stars" aria-label="5 out of 5 stars">
+                  <span class="star filled">★</span><span class="star filled">★</span><span class="star filled">★</span><span class="star filled">★</span><span class="star filled">★</span>
+                </div>
+                <p class="testimonial-comment">"Mohamed's prototyping skills brought our ideas to life before a single line of code was written. Communication was clear, timelines were met, and quality exceeded expectations."</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="testimonial-nav">
+            <button class="testimonial-btn prev" id="testimonialPrev" aria-label="Previous testimonial">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="15 18 9 12 15 6"/></svg>
+            </button>
+            <div class="testimonial-dots" id="testimonialDots"></div>
+            <button class="testimonial-btn next" id="testimonialNext" aria-label="Next testimonial">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="9 18 15 12 9 6"/></svg>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section services" id="services">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">What I Offer</span>
+          <h2 class="section-title">Services</h2>
+        </div>
+
+        <div class="services-grid">
+          <div class="service-card reveal-up">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+            </div>
+            <h3 class="service-name">HTML</h3>
+          </div>
+
+          <div class="service-card reveal-up">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+            </div>
+            <h3 class="service-name">CSS</h3>
+          </div>
+
+          <div class="service-card reveal-up">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 5.5A3.5 3.5 0 0 1 8.5 2H12v7H8.5A3.5 3.5 0 0 1 5 5.5z"/><path d="M12 2h3.5a3.5 3.5 0 1 1 0 7H12V2z"/><path d="M12 12.5a3.5 3.5 0 1 1 7 0 3.5 3.5 0 1 1-7 0z"/><path d="M5 19.5A3.5 3.5 0 0 1 8.5 16H12v3.5a3.5 3.5 0 0 1-7 0z"/><path d="M5 12.5A3.5 3.5 0 0 1 8.5 9H12v7H8.5A3.5 3.5 0 0 1 5 12.5z"/></svg>
+            </div>
+            <h3 class="service-name">Figma</h3>
+          </div>
+
+          <div class="service-card reveal-up">
+            <div class="service-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><path d="M21 15l-5-5L5 21"/></svg>
+            </div>
+            <h3 class="service-name">Photoshop</h3>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Get In Touch Section -->
+    <section class="section contact" id="contact">
+      <div class="container">
+        <div class="section-header reveal-up">
+          <span class="section-tag">Let's Connect</span>
+          <h2 class="section-title">Get In Touch</h2>
+          <p class="section-subtitle">Have a project in mind? I'd love to hear from you. Let's create something amazing together.</p>
+        </div>
+
+        <div class="contact-grid reveal-up">
+          <a href="mailto:mohamed.ahmed.uiux.designer@gmail.com" class="contact-card">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+            </div>
+            <div class="contact-info">
+              <span class="contact-label">Email</span>
+              <!-- Add Email Here -->
+              <span class="contact-value">mohamed.ahmed.uiux.designer@gmail.com</span>
+            </div>
+          </a>
+
+          <a href="tel:+1234567890" class="contact-card">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+            </div>
+            <div class="contact-info">
+              <span class="contact-label">Phone</span>
+              <!-- Add Phone Number Here -->
+              <span class="contact-value">+201021424921</span>
+            </div>
+          </a>
+
+          <a href="https://www.linkedin.com/in/mohamed--ahmed--" target="_blank" rel="noopener noreferrer" class="contact-card">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </div>
+            <div class="contact-info">
+              <span class="contact-label">LinkedIn</span>
+              <!-- Add LinkedIn Here -->
+              <span class="contact-value">Mohamed Ahmed</span>
+            </div>
+          </a>
+
+          <a href="https://www.facebook.com/share/18k4QgBrxy/" target="_blank" rel="noopener noreferrer" class="contact-card">
+            <div class="contact-icon">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </div>
+            <div class="contact-info">
+              <span class="contact-label">Facebook</span>
+              <!-- Add Facebook Here -->
+              <span class="contact-value">Mohamed Ahmed</span>
+            </div>
+          </a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <p class="footer-copy">&copy; 2026 Mohamed A. Saad</p>
+        <p class="footer-tagline">Crafting meaningful digital experiences</p>
+      </div>
+
+      <div class="footer-links">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-social">
+        <h4>Follow Me</h4>
+        <div class="social-icons">
+          <a href="https://www.linkedin.com/in/mohamed--ahmed--" aria-label="LinkedIn" class="social-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+          </a>
+          <a href="https://www.facebook.com/share/18k4QgBrxy/" target="_blank" rel="noopener noreferrer" aria-label="Facebook" class="social-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a>
+          <a href="mailto:mohamed.ahmed.uiux.designer@gmail.com" aria-label="Email" class="social-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back To Top -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
